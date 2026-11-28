@@ -294,6 +294,9 @@ class FakeHost:
     def entry_point_command(self, *args, **kwargs) -> Any:
         raise NotImplementedError("entry_point_command: CampusOnline doesn't use it")
 
+    def add_slide_reference_check(self, *args, **kwargs) -> Any:
+        raise NotImplementedError("add_slide_reference_check: CampusOnline doesn't use it")
+
     def terminal(self, *args, **kwargs) -> Any:
         raise NotImplementedError("terminal: CampusOnline doesn't use it")
 
