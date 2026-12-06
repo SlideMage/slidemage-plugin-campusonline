@@ -1,0 +1,36 @@
+%% Included in decks: slidemage-manual
+%%
+
+% CampusOnline plugin, manual slide 1 of 2 (2026-12-06): what the plugin adds, linking a deck to its course, and
+% what it contacts. Synced into a project's manual (Part C, "Your plugins") while the plugin is installed.
+\setSlideVersion{1-0-0+}
+\begin{standardframe}{CampusOnline: a deck and its course}
+	\small
+	The \emph{CampusOnline} plugin connects a course deck to its course on CAMPUSonline, the course system of many
+	universities (any server whose course pages are public).
+	\par\medskip
+	\begin{columns}[T,onlytextwidth]
+		\begin{column}{0.49\linewidth}
+			\shrinklists{1}
+			\textbf{Linking a deck}
+			\begin{enumerate}
+				\item Tag the deck as a course deck (\SMCmd{decktags}\SMCode{\{course\}})
+				\item \emph{Deck settings}, tab \emph{Course}: paste the course page's address under
+				      \emph{Course link}, then \emph{Save link}
+				\item \emph{Open} or \emph{Deck} $\rightarrow$ \emph{Open course page} opens it in the browser
+			\end{enumerate}
+			The link is a comment in the deck's preamble: without the plugin the deck compiles the same
+		\end{column}
+		\begin{column}{0.47\linewidth}
+			\shrinklists{1}
+			\textbf{What it adds}
+			\begin{itemize}
+				\item \emph{Admin slides}: a title slide and a table of the sessions, from the course's data
+				\item The \emph{Course} box in the sidebar: the next session's date, time and room
+				\item Previews of a deck whose course meets in the next 7 days are rendered first
+			\end{itemize}
+			\textbf{Privacy}: only the course's public data, fetched when you open the \emph{Course} tab; no
+			login, nothing about you is sent
+		\end{column}
+	\end{columns}
+\end{standardframe}
