@@ -1,6 +1,6 @@
 id = "campusonline"
 name = "CampusOnline"
-version = "1.0.3"
+version = "1.0.4"
 api_version = 1
 requires_slidemage = ">=1.0"
 summary = "Course links, admin slides and session-aware rendering for CAMPUSonline courses."
@@ -9,3 +9,7 @@ homepage = "https://github.com/SlideMage/slidemage-plugin-campusonline"
 license = "GPL-3.0-or-later"
 needs = ["A CAMPUSonline course page"]
 network = ["The CAMPUSonline server of the linked course"]
+# The plugin's slides in the SlideMage manual (manual/, SlideMage 1.3 and later): its id block, then the slides in deck order.
+manual_block = "3f"
+manual_slides = ["3fa-EN-CampusOnline-Course-Link",
+                 "3fb-EN-CampusOnline-Admin-Slides"]

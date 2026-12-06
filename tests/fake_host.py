@@ -297,6 +297,17 @@ class FakeHost:
     def add_slide_reference_check(self, *args, **kwargs) -> Any:
         raise NotImplementedError("add_slide_reference_check: CampusOnline doesn't use it")
 
+    # -- Host: calls for preview tools (SlideMage 1.2), which CampusOnline doesn't use ---------------------------------
+
+    def add_preview_tool(self, *args, **kwargs) -> Any:
+        raise NotImplementedError("add_preview_tool: CampusOnline doesn't use it")
+
+    def slide_text(self, *args, **kwargs) -> Any:
+        raise NotImplementedError("slide_text: CampusOnline doesn't use it")
+
+    def edit_slide_text(self, *args, **kwargs) -> Any:
+        raise NotImplementedError("edit_slide_text: CampusOnline doesn't use it")
+
     def terminal(self, *args, **kwargs) -> Any:
         raise NotImplementedError("terminal: CampusOnline doesn't use it")
 
