@@ -264,7 +264,7 @@ def test_translation_is_whole_word_only():
     assert translate_to_english("Gruppe 2 und Gruppe 3") == "Group 2 and Group 3"
     assert translate_to_english("Fragestunde") == "Q&A session"
     assert translate_to_english("Raum und Zeit tba", whole_only=True) == "Raum und Zeit tba"
-    assert translate_to_english("Prüfung 1 entfällt", whole_only=True) == "Exam 1 cancelled"
+    assert translate_to_english("Prüfung 1 entfällt", whole_only=True) == "Exam 1 canceled"
 
 
 @pytest.mark.parametrize("fetch, source, url, expected", [

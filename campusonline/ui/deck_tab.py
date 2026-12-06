@@ -48,7 +48,7 @@ class _OnShow(QObject):
 
 
 class CourseTab:
-    """The state and behaviour of one Course tab; `page` (a host Page) holds the widgets."""
+    """The state and behavior of one Course tab; `page` (a host Page) holds the widgets."""
 
     def __init__(self, host: Host, deck: Deck, page: Widget) -> None:
         self.host, self.deck, self.page = host, deck, page

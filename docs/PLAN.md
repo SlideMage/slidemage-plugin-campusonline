@@ -1,7 +1,7 @@
 # CampusOnline plugin: plan
 
 Turning SlideMage's built-in CAMPUSonline features into the plugin `campusonline`, released through the
-SlideMage plugin catalogue. Started from Stefan's handover (his `docs/PLUGINS_PLAN.md` and
+SlideMage plugin catalog. Started from Stefan's handover (his `docs/PLUGINS_PLAN.md` and
 `docs/Handover_2026-10-26-CampusOnline-Plugin.md`, which are not in any repository yet). Where things stand
 now: [Handover_2026-10-27.md](Handover_2026-10-27.md).
 
@@ -128,7 +128,7 @@ tests against the oldest and newest allowed SlideMage (only one API version, 1, 
 
 ### 6. The public repository and 1.0.0
 
-The catalogue lists only a public repository registered in `stpalan/slidemage-website`
+The catalog lists only a public repository registered in `stpalan/slidemage-website`
 `registry/plugins.toml`, named `slidemage-plugin-<id>` by convention. So:
 
 - create `SlideMage/slidemage-plugin-campusonline` (public, issues open) and push this branch to its `main`
@@ -136,7 +136,7 @@ The catalogue lists only a public repository registered in `stpalan/slidemage-we
 - replace `website/icon.svg` (still the template's), add screenshots in `website/screenshots/`;
 - date the 1.0.0 entry in `CHANGELOG.md`, tag `v1.0.0`; the Release workflow publishes the asset;
 - a pull request to `registry/plugins.toml` (`releases = ["1.0.0"]`);
-- release together with the first SlideMage without the built-in feature: the catalogue must list 1.0.0
+- release together with the first SlideMage without the built-in feature: the catalog must list 1.0.0
   before that SlideMage ships, and that SlideMage removes the code (Stefan's side) and offers the plugin to
   projects whose decks have a course link.
 
@@ -147,7 +147,7 @@ copies don't drift.
 
 For Jürgen (from Stefan's handover):
 
-- Repository name and owner: `SlideMage/slidemage-plugin-campusonline`, in the organisation (decided 2026-10-28).
+- Repository name and owner: `SlideMage/slidemage-plugin-campusonline`, in the organization (decided 2026-10-28).
 - A Settings tab: anything to put there (a default CAMPUSonline instance, a cache time)? Today there is nothing
   that needs one.
 - The box: anything else worth showing at a glance (lecturers, the group of the next session, the course
