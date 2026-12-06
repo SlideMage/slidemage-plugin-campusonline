@@ -11,7 +11,7 @@
   frame as given, without SlideMage's header) and inserts one ``\\slide{<id>-<DE|EN>-<id_suffix>}`` line per
   slide at the position, with its indent and the deck's line ending.
 - Widgets: real PySide6 widgets when PySide6 is installed (a Page is a QWidget with a ``body`` QVBoxLayout and a
-  ``changed`` signal; a Field a labelled QWidget; a caption a QLabel with ``tone``), else tiny stand-ins.
+  ``changed`` signal; a Field a labeled QWidget; a caption a QLabel with ``tone``), else tiny stand-ins.
 - Nothing is opened: open_url and open_deck_settings record their arguments.
 """
 from __future__ import annotations

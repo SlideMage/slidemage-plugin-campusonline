@@ -260,7 +260,7 @@ def test_multiple_groups_and_lecturers_build_combined_preview(host, qapp, fetche
     assert tab.slide_specs == []
 
 
-def test_empty_groups_are_labelled_in_the_picker_only(host, qapp, fetched):
+def test_empty_groups_are_labeled_in_the_picker_only(host, qapp, fetched):
     _, _, tab = make_tab(host)
     groups = (CourseGroup("Standardgruppe", GROUP.sessions[:1]), CourseGroup("Gruppe Operations Management", ()))
     tab._on_loaded(CourseSchedule(groups), DETAIL)

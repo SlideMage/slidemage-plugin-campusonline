@@ -22,7 +22,7 @@ background renders read that file and never contact the server.
 The plugin follows the [SlideMage plugin template](https://github.com/stpalan/slidemage-plugin-template) and the
 [plugin conventions](https://slidemage.org/plugins/submit/).
 
-`python build.py --check` checks the plugin against the catalogue's conventions: `plugin.toml`, the package and
+`python build.py --check` checks the plugin against the catalog's conventions: `plugin.toml`, the package and
 its `activate(host)`, the imports, no compiled files, and a `CHANGELOG.md` entry for the version. The **Check**
 workflow runs it on every push.
 
@@ -47,7 +47,7 @@ importable; run them with SlideMage's `src` on the path, for example
 
 A published version never changes: never replace or delete its asset; a fix is a new version.
 
-## Licence
+## License
 
 GPL-3.0-or-later, see `LICENSE`. The plugin comes with no warranty: to the extent permitted by applicable law, it is
 provided "as is", without warranty of any kind, and the copyright holders are not liable for any damage arising from

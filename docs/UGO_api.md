@@ -60,7 +60,7 @@ standard group hasn't been seen yet; an empty group name falls back to
 "Standardgruppe".
 
 `appointmentStatusType` (e.g. `CONFIRMED`) isn't read, as the old page's
-status column wasn't either; whether cancelled sessions appear in the
+status column wasn't either; whether canceled sessions appear in the
 list is untested.
 
 **Truncation:** the endpoint's name, "firstGroups", and its `totalCount`
@@ -186,7 +186,7 @@ Fields available on `cpCourseDto` (used by this module marked ✓):
 | `semesterDto.startOfAcademicSemester` / `endOfAcademicSemester` | Date range |
 | `lectureships[]` ✓ | One per instructor -- see below |
 | `displayMoreLectureships` | `true` if `lectureships[]` was truncated -- see caveat below |
-| `organisationResponsibleDto` | Responsible institute: name (langdata), link to its own org page |
+| `organizationResponsibleDto` | Responsible institute: name (langdata), link to its own org page |
 | `registrationAvailable`, `registrationInfo`, `registrationInfoStatus`, `registeredConfigType` | Registration status |
 | `identityCodeId`, `eLearningActive`, `lvCreditsEnabled` | Misc flags, not slide material |
 
